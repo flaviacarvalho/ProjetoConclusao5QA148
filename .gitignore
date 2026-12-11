@@ -1,0 +1,7 @@
+node_modules/
+test-results/
+playwright-report/
+/PLANEJAMENTO.md
+/evidencias/e5/
+/evidencias/e7b/
+.DS_Store
